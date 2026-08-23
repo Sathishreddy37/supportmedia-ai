@@ -1,0 +1,261 @@
+[
+  {
+    "id": "TQ001",
+    "question": "How do I login?",
+    "expected_category": "ACCOUNT_ACCESS",
+    "expected_outcome": "answered",
+    "expected_kb_id": "KB001"
+  },
+  {
+    "id": "TQ002",
+    "question": "How do I log in?",
+    "expected_category": "ACCOUNT_ACCESS",
+    "expected_outcome": "answered",
+    "expected_kb_id": "KB001"
+  },
+  {
+    "id": "TQ003",
+    "question": "How can I sign in?",
+    "expected_category": "ACCOUNT_ACCESS",
+    "expected_outcome": "answered",
+    "expected_kb_id": "KB001"
+  },
+  {
+    "id": "TQ004",
+    "question": "I forgot my password.",
+    "expected_category": "ACCOUNT_ACCESS",
+    "expected_outcome": "answered",
+    "expected_kb_id": "KB002"
+  },
+  {
+    "id": "TQ005",
+    "question": "How do I reset my password?",
+    "expected_category": "ACCOUNT_ACCESS",
+    "expected_outcome": "answered",
+    "expected_kb_id": "KB002"
+  },
+  {
+    "id": "TQ006",
+    "question": "My account is locked.",
+    "expected_category": "ACCOUNT_ACCESS",
+    "expected_outcome": "answered",
+    "expected_kb_id": "KB003"
+  },
+  {
+    "id": "TQ007",
+    "question": "How do I unlock my account?",
+    "expected_category": "ACCOUNT_ACCESS",
+    "expected_outcome": "answered",
+    "expected_kb_id": "KB003"
+  },
+  {
+    "id": "TQ008",
+    "question": "How do I change my email?",
+    "expected_category": "ACCOUNT_ACCESS",
+    "expected_outcome": "answered",
+    "expected_kb_id": "KB004"
+  },
+  {
+    "id": "TQ009",
+    "question": "How do I enable 2FA?",
+    "expected_category": "ACCOUNT_ACCESS",
+    "expected_outcome": "answered",
+    "expected_kb_id": "KB005"
+  },
+  {
+    "id": "TQ010",
+    "question": "I cannot access my account.",
+    "expected_category": "ACCOUNT_ACCESS",
+    "expected_outcome": "answered",
+    "expected_kb_id": "KB006"
+  },
+  {
+    "id": "TQ011",
+    "question": "How much is TaskFlow Pro?",
+    "expected_category": "BILLING",
+    "expected_outcome": "answered",
+    "expected_kb_id": "KB008"
+  },
+  {
+    "id": "TQ012",
+    "question": "What does Pro cost?",
+    "expected_category": "BILLING",
+    "expected_outcome": "answered",
+    "expected_kb_id": "KB008"
+  },
+  {
+    "id": "TQ013",
+    "question": "What plans are available?",
+    "expected_category": "BILLING",
+    "expected_outcome": "answered",
+    "expected_kb_id": "KB007"
+  },
+  {
+    "id": "TQ014",
+    "question": "How do I upgrade?",
+    "expected_category": "BILLING",
+    "expected_outcome": "answered",
+    "expected_kb_id": "KB009"
+  },
+  {
+    "id": "TQ015",
+    "question": "How do I downgrade?",
+    "expected_category": "BILLING",
+    "expected_outcome": "answered",
+    "expected_kb_id": "KB010"
+  },
+  {
+    "id": "TQ016",
+    "question": "When will I be charged?",
+    "expected_category": "BILLING",
+    "expected_outcome": "answered",
+    "expected_kb_id": "KB011"
+  },
+  {
+    "id": "TQ017",
+    "question": "Can I get a refund?",
+    "expected_category": "BILLING",
+    "expected_outcome": "answered",
+    "expected_kb_id": "KB012"
+  },
+  {
+    "id": "TQ018",
+    "question": "What payment methods are supported?",
+    "expected_category": "BILLING",
+    "expected_outcome": "answered",
+    "expected_kb_id": "KB013"
+  },
+  {
+    "id": "TQ019",
+    "question": "Where can I find my invoice?",
+    "expected_category": "BILLING",
+    "expected_outcome": "answered",
+    "expected_kb_id": "KB014"
+  },
+  {
+    "id": "TQ020",
+    "question": "Which browsers does TaskFlow support?",
+    "expected_category": "TECHNICAL",
+    "expected_outcome": "answered",
+    "expected_kb_id": "KB015"
+  },
+  {
+    "id": "TQ021",
+    "question": "What is the maximum file upload size?",
+    "expected_category": "TECHNICAL",
+    "expected_outcome": "answered",
+    "expected_kb_id": "KB016"
+  },
+  {
+    "id": "TQ022",
+    "question": "How big can my file be?",
+    "expected_category": "TECHNICAL",
+    "expected_outcome": "answered",
+    "expected_kb_id": "KB016"
+  },
+  {
+    "id": "TQ023",
+    "question": "What file formats are supported?",
+    "expected_category": "TECHNICAL",
+    "expected_outcome": "answered",
+    "expected_kb_id": "KB017"
+  },
+  {
+    "id": "TQ024",
+    "question": "Why can't I upload my file?",
+    "expected_category": "TECHNICAL",
+    "expected_outcome": "answered",
+    "expected_kb_id": "KB018"
+  },
+  {
+    "id": "TQ025",
+    "question": "Why is TaskFlow not loading?",
+    "expected_category": "TECHNICAL",
+    "expected_outcome": "answered",
+    "expected_kb_id": "KB019"
+  },
+  {
+    "id": "TQ026",
+    "question": "Why is TaskFlow slow?",
+    "expected_category": "TECHNICAL",
+    "expected_outcome": "answered",
+    "expected_kb_id": "KB020"
+  },
+  {
+    "id": "TQ027",
+    "question": "Can I use TaskFlow on mobile?",
+    "expected_category": "TECHNICAL",
+    "expected_outcome": "answered",
+    "expected_kb_id": "KB021"
+  },
+  {
+    "id": "TQ028",
+    "question": "What are the system requirements?",
+    "expected_category": "TECHNICAL",
+    "expected_outcome": "answered",
+    "expected_kb_id": "KB022"
+  },
+  {
+    "id": "TQ029",
+    "question": "Can TaskFlow repair my laptop?",
+    "expected_category": "AMBIGUOUS",
+    "expected_outcome": "escalated",
+    "expected_kb_id": null
+  },
+  {
+    "id": "TQ030",
+    "question": "Can TaskFlow predict stock prices?",
+    "expected_category": "AMBIGUOUS",
+    "expected_outcome": "escalated",
+    "expected_kb_id": null
+  },
+  {
+    "id": "TQ031",
+    "question": "What is today's weather?",
+    "expected_category": "AMBIGUOUS",
+    "expected_outcome": "escalated",
+    "expected_kb_id": null
+  },
+  {
+    "id": "TQ032",
+    "question": "Can TaskFlow book my flight?",
+    "expected_category": "AMBIGUOUS",
+    "expected_outcome": "escalated",
+    "expected_kb_id": null
+  },
+  {
+    "id": "TQ033",
+    "question": "I have a problem.",
+    "expected_category": "AMBIGUOUS",
+    "expected_outcome": "escalated",
+    "expected_kb_id": null
+  },
+  {
+    "id": "TQ034",
+    "question": "Something is wrong with my account.",
+    "expected_category": "AMBIGUOUS",
+    "expected_outcome": "escalated",
+    "expected_kb_id": null
+  },
+  {
+    "id": "TQ035",
+    "question": "I cannot log in because I forgot my password.",
+    "expected_category": "ACCOUNT_ACCESS",
+    "expected_outcome": "answered",
+    "expected_kb_id": "KB002"
+  },
+  {
+    "id": "TQ036",
+    "question": "How do I access the billing page?",
+    "expected_category": "BILLING",
+    "expected_outcome": "answered",
+    "expected_kb_id": "KB014"
+  },
+  {
+    "id": "TQ037",
+    "question": "Why can't I upload a billing invoice?",
+    "expected_category": "TECHNICAL",
+    "expected_outcome": "answered",
+    "expected_kb_id": "KB018"
+  }
+]

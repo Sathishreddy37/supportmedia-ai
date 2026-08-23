@@ -1,0 +1,303 @@
+[
+  {
+    "id": "KB001",
+    "category": "ACCOUNT_ACCESS",
+    "topic": "LOGIN",
+    "question": "How do I log in to TaskFlow?",
+    "aliases": [
+      "How do I login?",
+      "How do I log in?",
+      "How can I sign in?",
+      "Where can I sign in?",
+      "How do I access my TaskFlow account?"
+    ],
+    "problem": "Customer does not know how to access their TaskFlow account.",
+    "answer": "Open the TaskFlow login page. Enter your registered email address and password, then click 'Sign In' to access your account."
+  },
+  {
+    "id": "KB002",
+    "category": "ACCOUNT_ACCESS",
+    "topic": "PASSWORD RESET",
+    "question": "How do I reset my forgotten password?",
+    "aliases": [
+      "I forgot my password.",
+      "How can I reset my password?",
+      "I cannot remember my password.",
+      "How do I create a new password?"
+    ],
+    "problem": "Customer has forgotten their TaskFlow password.",
+    "answer": "On the TaskFlow login page, click 'Forgot Password?'. Enter your registered email address and follow the instructions sent to your email."
+  },
+  {
+    "id": "KB003",
+    "category": "ACCOUNT_ACCESS",
+    "topic": "ACCOUNT LOCKED",
+    "question": "What should I do if my account is locked?",
+    "aliases": [
+      "My account is locked.",
+      "Why is my TaskFlow account locked?",
+      "How can I unlock my account?",
+      "How do I unlock my account?"
+    ],
+    "problem": "Customer cannot access TaskFlow because the account is locked.",
+    "answer": "Wait 15 minutes and try signing in again. If the account remains locked, contact TaskFlow support for account recovery assistance."
+  },
+  {
+    "id": "KB004",
+    "category": "ACCOUNT_ACCESS",
+    "topic": "CHANGE EMAIL",
+    "question": "How do I change the email address associated with my account?",
+    "aliases": [
+      "How can I change my email?",
+      "I want to update my email.",
+      "Can I change my registered email?"
+    ],
+    "problem": "Customer wants to update their registered email address.",
+    "answer": "Go to Settings → Account → Email Address. Enter the new email address and follow the verification instructions sent to the new address."
+  },
+  {
+    "id": "KB005",
+    "category": "ACCOUNT_ACCESS",
+    "topic": "TWO-FACTOR AUTHENTICATION",
+    "question": "How do I enable two-factor authentication?",
+    "aliases": [
+      "How do I enable 2FA?",
+      "How can I turn on two-factor authentication?",
+      "Does TaskFlow support 2FA?"
+    ],
+    "problem": "Customer wants additional account security.",
+    "answer": "Go to Settings → Security → Two-Factor Authentication. Select 'Enable 2FA' and follow the setup instructions."
+  },
+  {
+    "id": "KB006",
+    "category": "ACCOUNT_ACCESS",
+    "topic": "ACCOUNT RECOVERY",
+    "question": "What should I do if I cannot access my account?",
+    "aliases": [
+      "I cannot access my account.",
+      "I lost access to my account.",
+      "How can I recover my account?",
+      "I cannot log in to my account."
+    ],
+    "problem": "Customer cannot access their TaskFlow account and normal login or password reset does not resolve the issue.",
+    "answer": "First try the password reset process. If you still cannot access the account, contact TaskFlow support and provide your registered email address for account recovery assistance."
+  },
+  {
+    "id": "KB007",
+    "category": "BILLING",
+    "topic": "PLANS",
+    "question": "What TaskFlow plans are available?",
+    "aliases": [
+      "What plans does TaskFlow offer?",
+      "Which TaskFlow plans can I choose?",
+      "What subscription options are available?"
+    ],
+    "problem": "Customer wants to know what subscription plans are available.",
+    "answer": "TaskFlow provides Free, Pro, and Business plans. The Free plan is intended for basic usage, while Pro and Business provide additional features and capacity."
+  },
+  {
+    "id": "KB008",
+    "category": "BILLING",
+    "topic": "PRICING",
+    "question": "How much does the TaskFlow Pro plan cost?",
+    "aliases": [
+      "What is the price of Pro?",
+      "How much is TaskFlow Pro?",
+      "What does the Pro plan cost?"
+    ],
+    "problem": "Customer wants to know the Pro subscription price.",
+    "answer": "The TaskFlow Pro plan costs $19 per user per month."
+  },
+  {
+    "id": "KB009",
+    "category": "BILLING",
+    "topic": "UPGRADE",
+    "question": "How do I upgrade my TaskFlow plan?",
+    "aliases": [
+      "How can I upgrade?",
+      "I want to upgrade to Pro.",
+      "How do I move from Free to Pro?"
+    ],
+    "problem": "Customer wants to move to a higher subscription plan.",
+    "answer": "Go to Settings → Billing → Change Plan. Select the plan you want and follow the payment instructions to complete the upgrade."
+  },
+  {
+    "id": "KB010",
+    "category": "BILLING",
+    "topic": "DOWNGRADE",
+    "question": "How do I downgrade my TaskFlow plan?",
+    "aliases": [
+      "Can I downgrade my subscription?",
+      "How do I move to a lower plan?",
+      "I want to downgrade."
+    ],
+    "problem": "Customer wants to move to a lower subscription plan.",
+    "answer": "Go to Settings → Billing → Change Plan and select the lower plan. The change will take effect at the end of the current billing period."
+  },
+  {
+    "id": "KB011",
+    "category": "BILLING",
+    "topic": "BILLING CYCLE",
+    "question": "When will I be charged for my TaskFlow subscription?",
+    "aliases": [
+      "When is my billing date?",
+      "When does TaskFlow charge me?",
+      "How often will I be billed?"
+    ],
+    "problem": "Customer wants to understand when subscription charges occur.",
+    "answer": "TaskFlow subscriptions are billed monthly on the same date the subscription was originally started."
+  },
+  {
+    "id": "KB012",
+    "category": "BILLING",
+    "topic": "REFUND",
+    "question": "Can I get a refund for my TaskFlow subscription?",
+    "aliases": [
+      "How do I request a refund?",
+      "Can I get my subscription payment back?",
+      "What is the refund policy?"
+    ],
+    "problem": "Customer wants to request a subscription refund.",
+    "answer": "Refund requests should be submitted to TaskFlow support within 14 days of the original subscription payment. The support team will review the request according to the refund policy."
+  },
+  {
+    "id": "KB013",
+    "category": "BILLING",
+    "topic": "PAYMENT METHODS",
+    "question": "What payment methods does TaskFlow support?",
+    "aliases": [
+      "How can I pay for TaskFlow?",
+      "What payment options are available?",
+      "Can I pay by credit card?"
+    ],
+    "problem": "Customer wants to know which payment methods are supported.",
+    "answer": "TaskFlow supports major credit and debit cards for subscription payments."
+  },
+  {
+    "id": "KB014",
+    "category": "BILLING",
+    "topic": "INVOICES",
+    "question": "Where can I find my TaskFlow invoice?",
+    "aliases": [
+      "How do I download my invoice?",
+      "Where are my invoices?",
+      "Can I get a billing receipt?",
+      "How do I access the billing page?",
+      "Where can I find my invoice?"
+    ],
+    "problem": "Customer wants to view or download a billing invoice.",
+    "answer": "Go to Settings → Billing → Invoices. Select the required invoice to view or download it."
+  },
+  {
+    "id": "KB015",
+    "category": "TECHNICAL",
+    "topic": "SUPPORTED BROWSERS",
+    "question": "Which browsers does TaskFlow support?",
+    "aliases": [
+      "What browsers can I use?",
+      "Is Chrome supported?",
+      "Does TaskFlow work with Firefox?",
+      "Which browser should I use?"
+    ],
+    "problem": "Customer wants to know which web browsers are supported.",
+    "answer": "TaskFlow supports the latest versions of Google Chrome, Mozilla Firefox, Microsoft Edge, and Apple Safari."
+  },
+  {
+    "id": "KB016",
+    "category": "TECHNICAL",
+    "topic": "FILE UPLOAD LIMIT",
+    "question": "What is the maximum file upload size?",
+    "aliases": [
+      "How big can my file be?",
+      "What is the upload limit?",
+      "How large of a file can I upload?",
+      "What is the maximum upload size?"
+    ],
+    "problem": "Customer cannot determine how large a file can be uploaded.",
+    "answer": "The maximum file upload size is 100 MB per file."
+  },
+  {
+    "id": "KB017",
+    "category": "TECHNICAL",
+    "topic": "FILE FORMATS",
+    "question": "What file formats can I upload to TaskFlow?",
+    "aliases": [
+      "Which file types are supported?",
+      "What files can I upload?",
+      "Can I upload PDF files?",
+      "Does TaskFlow support CSV files?"
+    ],
+    "problem": "Customer wants to know which file formats are supported.",
+    "answer": "TaskFlow supports PDF, DOCX, XLSX, CSV, PNG, and JPG files."
+  },
+  {
+    "id": "KB018",
+    "category": "TECHNICAL",
+    "topic": "UPLOAD TROUBLESHOOTING",
+    "question": "Why can't I upload my file?",
+    "aliases": [
+      "My file won't upload.",
+      "File upload is not working.",
+      "Why does my upload fail?",
+      "I cannot upload a document.",
+      "Why can't I upload a billing invoice?"
+    ],
+    "problem": "Customer is experiencing a file upload failure.",
+    "answer": "First verify that the file is under 100 MB and uses a supported file format. Refresh the TaskFlow page and try uploading again. If the problem continues, contact TaskFlow support."
+  },
+  {
+    "id": "KB019",
+    "category": "TECHNICAL",
+    "topic": "APPLICATION LOADING",
+    "question": "Why is TaskFlow not loading?",
+    "aliases": [
+      "TaskFlow is not opening.",
+      "The website is stuck loading.",
+      "TaskFlow won't load.",
+      "The application is blank."
+    ],
+    "problem": "Customer cannot properly load the TaskFlow application.",
+    "answer": "Refresh the page and verify that you are using a supported browser. Clear the browser cache if the problem continues. If TaskFlow still does not load, contact support."
+  },
+  {
+    "id": "KB020",
+    "category": "TECHNICAL",
+    "topic": "PERFORMANCE",
+    "question": "Why is TaskFlow running slowly?",
+    "aliases": [
+      "TaskFlow is very slow.",
+      "Why is TaskFlow slow?",
+      "Why is the application slow?",
+      "TaskFlow performance is poor.",
+      "The application takes too long to respond."
+    ],
+    "problem": "Customer is experiencing slow application performance.",
+    "answer": "Refresh the TaskFlow page, close unnecessary browser tabs, and make sure you are using a supported browser. If the problem continues, contact TaskFlow support."
+  },
+  {
+    "id": "KB021",
+    "category": "TECHNICAL",
+    "topic": "MOBILE SUPPORT",
+    "question": "Can I use TaskFlow on a mobile device?",
+    "aliases": [
+      "Does TaskFlow work on mobile?",
+      "Can I access TaskFlow from my phone?",
+      "Is TaskFlow available on smartphones?"
+    ],
+    "problem": "Customer wants to know whether TaskFlow can be used on mobile.",
+    "answer": "TaskFlow can be accessed through a mobile web browser. For the best experience, use a supported and up-to-date mobile browser."
+  },
+  {
+    "id": "KB022",
+    "category": "TECHNICAL",
+    "topic": "SYSTEM REQUIREMENTS",
+    "question": "What are the system requirements for TaskFlow?",
+    "aliases": [
+      "What do I need to run TaskFlow?",
+      "What computer do I need?",
+      "What are the requirements?"
+    ],
+    "problem": "Customer wants to know the basic requirements for using TaskFlow.",
+    "answer": "TaskFlow requires a modern web browser and a stable internet connection. Use the latest version of Chrome, Firefox, Edge, or Safari for the best experience."
+  }
+]
